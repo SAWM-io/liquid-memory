@@ -171,9 +171,8 @@ from the checkpoint without replaying their writes.
 | `trace(world)` | A local source/receipt export, with its coverage explicitly labeled |
 | `purge_world(world, operation_id=..., confirm_entity_id=...)` | Explicit scoped erasure; blocks reuse and checks memory + ODVL receipts |
 
-Basira persists the declarations. TSST retrieves evidence with temporal and
-contextual controls. ODVL provides memory activation measurements used by the
-Cloud memory system. An ODVL value is **not** a probability of truth, a personality
+Basira persists the declarations. TSST retrieves relevant evidence. ODVL
+re-ranks memory. An ODVL value is **not** a probability of truth, a personality
 score or an emotion. This example exposes actual measurements and does not
 invent a value when one is unavailable.
 
