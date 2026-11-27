@@ -5,7 +5,7 @@ import os
 import urllib.request
 
 URL = "https://basira.sawm.io/static/sdk/basira_client.py"
-SHA256 = "87e54bf3dcc3e475f7ba7ec9af674c868396209bd834de02e932e14c197fb9cb"
+SHA256 = "3ed18581ed55531218dc92e05125e1f94e9a9d3ddce2d8fbb83a7513be6deb9c"
 
 
 def install(data, destination):
