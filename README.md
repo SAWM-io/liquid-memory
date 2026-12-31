@@ -6,6 +6,22 @@
 
 [Français](README.fr.md) · [Developer guide](docs/agents-and-characters.md) · [Basira Cloud](https://basira.sawm.io) · [API documentation](https://basira.sawm.io/documentation)
 
+## Recover a write without a Cloud account
+
+Use **SQLite, PostgreSQL or MongoDB** with the same `WorldMemory` writer.
+The adapters persist facts, revisions and receipts. If a reply is lost after
+commit, retrying in a new process recovers the original receipt. Try SQLite
+with Python 3.10+ and its standard library.
+
+```sh
+python3 check_recovery.py sqlite --out sqlite-run.json
+python3 verify_recovery.py sqlite-run.json
+```
+
+[Run all three databases and inspect the results](docs/storage.md) · [SHA-256](evidence/storage-v1/SHA256SUMS.txt)
+
+## Connect to Basira Cloud
+
 Build assistants, digital employees, game characters and agent teams that can
 keep working across sessions. Use **Basira, TSST and ODVL through the public
 Cloud API** to preserve information, revisit earlier states and retrieve

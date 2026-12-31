@@ -6,6 +6,23 @@
 
 [English](README.md) · [Guide développeur](docs/agents-and-characters.md) · [Documentation Basira](https://basira.sawm.io/documentation)
 
+## Reprendre une écriture sans compte Cloud
+
+Vous pouvez utiliser **SQLite, PostgreSQL ou MongoDB** avec le même code
+`WorldMemory`. Ces bases conservent les faits, leurs révisions et les reçus.
+Si la réponse se perd après une écriture, un nouveau processus peut récupérer
+le reçu d’origine sans ajouter de doublon. L’essai SQLite utilise uniquement
+la bibliothèque standard de Python 3.10 ou plus récent.
+
+```sh
+python3 check_recovery.py sqlite --out sqlite-run.json
+python3 verify_recovery.py sqlite-run.json
+```
+
+[Essais sur les trois bases et résultats](docs/storage.md) · [Empreintes SHA-256](evidence/storage-v1/SHA256SUMS.txt)
+
+## Connexion à Basira Cloud
+
 Ce dépôt montre comment connecter votre modèle, votre assistant, un employé
 numérique ou un personnage à **Basira, TSST et ODVL dans le Cloud**. Le but :
 conserver les informations utiles, suivre leurs changements et reprendre une

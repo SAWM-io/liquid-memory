@@ -1,0 +1,203 @@
+{
+  "backend": "sqlite",
+  "cases": [
+    {
+      "backend_replays": 1,
+      "before": {
+        "all_rows_sha256": "3f855ea5efdb1ff9bf4e59f80b3df9cb8ff4c84e3732b212eca447498bda6efb",
+        "confirmed": 0,
+        "facts": [
+          "Dock B83"
+        ],
+        "pending": [
+          "dispatch-1"
+        ],
+        "process": "515b4e4af61941af8c348bc5d6dee785",
+        "receipt_sha256": "b6054497b6f30a833ba207c21240d76be52481cb1be31886518e4fa75b95b3ae",
+        "request_sha256": "46ee4af6dc8586c36174f477ea2f9d858ec96fd35747aba97bb8390f28a24b2c",
+        "revision": 1,
+        "stored": 1
+      },
+      "committed_rows": [
+        {
+          "key": "write-cd9ae1f2749d5872f7c4c9bcc4db96ca73dc18a893580e6094e32e18606d87e6",
+          "receipt": {
+            "candidate_id": "candidate-d0ddae03f70b37185130fdbea5394e5bda2377e0e1fc8b0b8782b7b9419f1c83",
+            "claim_key": "claim-98fcb8ad4ecd656846cd645c9a582adfed3af31e3c1fd3d00db1684618c73783",
+            "entity_id": "ent_3c1663fa70934cd2b739c18c362c4dea",
+            "memory_space_id": "sqlite-3410c4488fbe4d599c7f47015d579fbc",
+            "odvl_applied": false,
+            "receipt_id": "eeadbe957bfc4c759f117b831e751a4a",
+            "revision": 1,
+            "status": "completed"
+          },
+          "request": "[\"ent_3c1663fa70934cd2b739c18c362c4dea\",{\"belief_time_ms\":1798735749528,\"candidate_id\":\"candidate-d0ddae03f70b37185130fdbea5394e5bda2377e0e1fc8b0b8782b7b9419f1c83\",\"claim_key\":\"claim-98fcb8ad4ecd656846cd645c9a582adfed3af31e3c1fd3d00db1684618c73783\",\"confidence\":1.0,\"content\":\"Dock B83\",\"decision_time_ms\":1798735749528,\"epistemic_status\":\"reported\",\"evidence\":\"synthetic:dispatch\",\"provenance_key\":\"source-a6ebd4738b67a4b800d05698e4dab64af6b2e0f317d07b3ca5aab807baa20736\",\"valid_time_ms\":1798735749528}]"
+        }
+      ],
+      "final": {
+        "all_rows_sha256": "3f855ea5efdb1ff9bf4e59f80b3df9cb8ff4c84e3732b212eca447498bda6efb",
+        "confirmed": 1,
+        "facts": [
+          "Dock B83"
+        ],
+        "pending": [],
+        "process": "9f77c69ad3a34f498ef96b819320107e",
+        "receipt_sha256": "b6054497b6f30a833ba207c21240d76be52481cb1be31886518e4fa75b95b3ae",
+        "request_sha256": "46ee4af6dc8586c36174f477ea2f9d858ec96fd35747aba97bb8390f28a24b2c",
+        "revision": 1,
+        "stored": 1
+      },
+      "lost_revision": 1,
+      "refused": [
+        "edited-retry",
+        "premature-revision",
+        "same-key-changed-body",
+        "different-space-checkpoint",
+        "different-space-read",
+        "different-space-write"
+      ],
+      "reopened": {
+        "all_rows_sha256": "3f855ea5efdb1ff9bf4e59f80b3df9cb8ff4c84e3732b212eca447498bda6efb",
+        "confirmed": 0,
+        "facts": [
+          "Dock B83"
+        ],
+        "pending": [
+          "dispatch-1"
+        ],
+        "process": "9f77c69ad3a34f498ef96b819320107e",
+        "receipt_sha256": "b6054497b6f30a833ba207c21240d76be52481cb1be31886518e4fa75b95b3ae",
+        "request_sha256": "46ee4af6dc8586c36174f477ea2f9d858ec96fd35747aba97bb8390f28a24b2c",
+        "revision": 1,
+        "stored": 1
+      }
+    },
+    {
+      "backend_replays": 1,
+      "before": {
+        "all_rows_sha256": "2e9ae7bd3935ca78a1a8854de24e0abfcdb02d96e0abc58ef0a6bc79b9a86e68",
+        "confirmed": 1,
+        "facts": [
+          "Dock B83",
+          "Dock T57"
+        ],
+        "pending": [
+          "dispatch-2"
+        ],
+        "process": "91bbbd8bf4f849a1b605489d0dfdb2df",
+        "receipt_sha256": "7158d7e6ae4581063df3cb9ec50486c78beca8ac59ed0e18e3f0772a02a4438b",
+        "request_sha256": "6604e98edb8356138f1ebc606a98b4459bbb0220cea642fc59b6368926f4d234",
+        "revision": 2,
+        "stored": 2
+      },
+      "committed_rows": [
+        {
+          "key": "write-94dc74013138b8f46977db92d033676ae0351293c5f37c2ba70d60ba76f3d626",
+          "receipt": {
+            "candidate_id": "candidate-a7ff8a0b90eb7f62c57097e13bd3fd9512b4e87c20a91fb59caaace991c90dc1",
+            "claim_key": "claim-206bcc5f54dacde9d5cfee871e6a25642f2739794cc9e0365f266379dda88120",
+            "entity_id": "ent_35f04accf4374c25a9bad559484ce362",
+            "memory_space_id": "sqlite-828d328dc7304a49bf21699d2bd1e7b4",
+            "odvl_applied": false,
+            "receipt_id": "e258e652d82045c1a57043d273f3efa4",
+            "revision": 1,
+            "status": "completed"
+          },
+          "request": "[\"ent_35f04accf4374c25a9bad559484ce362\",{\"belief_time_ms\":1798735749649,\"candidate_id\":\"candidate-a7ff8a0b90eb7f62c57097e13bd3fd9512b4e87c20a91fb59caaace991c90dc1\",\"claim_key\":\"claim-206bcc5f54dacde9d5cfee871e6a25642f2739794cc9e0365f266379dda88120\",\"confidence\":1.0,\"content\":\"Dock B83\",\"decision_time_ms\":1798735749649,\"epistemic_status\":\"reported\",\"evidence\":\"synthetic:dispatch\",\"provenance_key\":\"source-a6ebd4738b67a4b800d05698e4dab64af6b2e0f317d07b3ca5aab807baa20736\",\"valid_time_ms\":1798735749649}]"
+        },
+        {
+          "key": "write-d6773dc1d3c110febc3acce3e2002427661372c94d0dbcb7a396b4878cdff7b7",
+          "receipt": {
+            "candidate_id": "candidate-fd37cfdf4d5c7ec978e20030388a80ea30e22ab4b9dc393f022d4175f339aa94",
+            "claim_key": "claim-206bcc5f54dacde9d5cfee871e6a25642f2739794cc9e0365f266379dda88120",
+            "entity_id": "ent_35f04accf4374c25a9bad559484ce362",
+            "memory_space_id": "sqlite-828d328dc7304a49bf21699d2bd1e7b4",
+            "odvl_applied": false,
+            "receipt_id": "a2ffd70982514a78a9f6a1c2bdee5721",
+            "revision": 2,
+            "status": "completed"
+          },
+          "request": "[\"ent_35f04accf4374c25a9bad559484ce362\",{\"belief_time_ms\":1798735749650,\"candidate_id\":\"candidate-fd37cfdf4d5c7ec978e20030388a80ea30e22ab4b9dc393f022d4175f339aa94\",\"claim_key\":\"claim-206bcc5f54dacde9d5cfee871e6a25642f2739794cc9e0365f266379dda88120\",\"confidence\":1.0,\"content\":\"Dock T57\",\"decision_time_ms\":1798735749650,\"declared_revision\":true,\"epistemic_status\":\"reported\",\"evidence\":\"synthetic:dispatch\",\"provenance_key\":\"source-a6ebd4738b67a4b800d05698e4dab64af6b2e0f317d07b3ca5aab807baa20736\",\"reason\":\"Application-confirmed revision of dock\",\"valid_time_ms\":1798735749650}]"
+        }
+      ],
+      "final": {
+        "all_rows_sha256": "2e9ae7bd3935ca78a1a8854de24e0abfcdb02d96e0abc58ef0a6bc79b9a86e68",
+        "confirmed": 2,
+        "facts": [
+          "Dock B83",
+          "Dock T57"
+        ],
+        "pending": [],
+        "process": "6ef4b69a2d0044a7aa2bbaa4bcf56280",
+        "receipt_sha256": "7158d7e6ae4581063df3cb9ec50486c78beca8ac59ed0e18e3f0772a02a4438b",
+        "request_sha256": "6604e98edb8356138f1ebc606a98b4459bbb0220cea642fc59b6368926f4d234",
+        "revision": 2,
+        "stored": 2
+      },
+      "lost_revision": 2,
+      "refused": [
+        "edited-retry",
+        "premature-revision",
+        "same-key-changed-body",
+        "different-space-checkpoint",
+        "different-space-read",
+        "different-space-write"
+      ],
+      "reopened": {
+        "all_rows_sha256": "2e9ae7bd3935ca78a1a8854de24e0abfcdb02d96e0abc58ef0a6bc79b9a86e68",
+        "confirmed": 1,
+        "facts": [
+          "Dock B83",
+          "Dock T57"
+        ],
+        "pending": [
+          "dispatch-2"
+        ],
+        "process": "6ef4b69a2d0044a7aa2bbaa4bcf56280",
+        "receipt_sha256": "7158d7e6ae4581063df3cb9ec50486c78beca8ac59ed0e18e3f0772a02a4438b",
+        "request_sha256": "6604e98edb8356138f1ebc606a98b4459bbb0220cea642fc59b6368926f4d234",
+        "revision": 2,
+        "stored": 2
+      }
+    }
+  ],
+  "concurrent": {
+    "receipt_hashes": [
+      "87aa004f621580e2b42855292701914c0a0db410eb5d40a56fa03d5c507ab9ac",
+      "87aa004f621580e2b42855292701914c0a0db410eb5d40a56fa03d5c507ab9ac"
+    ],
+    "row": {
+      "key": "retry",
+      "receipt": {
+        "candidate_id": "dispatch",
+        "claim_key": "dock",
+        "entity_id": "ent_16f7d8e088494f0fbfe907b773e3dee0",
+        "memory_space_id": "sqlite-124f3c67643e4ab997afd14f18509ca6",
+        "odvl_applied": false,
+        "receipt_id": "816e119e2bd742e5bed1857d33dc9504",
+        "revision": 1,
+        "status": "completed"
+      },
+      "request": "[\"ent_16f7d8e088494f0fbfe907b773e3dee0\",{\"candidate_id\":\"dispatch\",\"claim_key\":\"dock\",\"content\":\"Dock B83\"}]"
+    },
+    "stored": 1,
+    "submissions": 2
+  },
+  "database_version": "3.53.0",
+  "driver": null,
+  "driver_version": null,
+  "ended_utc": "2026-12-31T16:49:09+00:00",
+  "python": "3.14.4",
+  "schema": "liquid-memory-recovery/v1",
+  "sources": {
+    "check_recovery.py": "ef35ff1958461baddacefa11d6fdcc69ce8d54d229356dc47caa5638221635f2",
+    "memory.py": "a534198a1af1c12188e6716f573b15212d6e4b0e779680fcce0860a7c5b2c138",
+    "stores/__init__.py": "2f5f2fd27c28a4d39050965fe32e41991676a3a04247fb9ffdd92615278f913a",
+    "stores/base.py": "f38ecb47309f7c9d69788bfb39f70ebc56a349ce9b8031b57f2f99285e35e3e3",
+    "stores/mongo.py": "3c9d4a4a0edd6aeb2cf37653e1a945a46df6f22aaebf0d674119140e33959a3b",
+    "stores/sql.py": "2249d2501a4031c6e97d67e07d9edb8737c6ca1ec94c6bfea8b60db45a88b686",
+    "tests/test_stores.py": "ca87ee0674e8ff8c5ff7f7a5189c51741fb5d2309dc2bf82edc43f2de07681c8",
+    "verify_recovery.py": "985eae917d03bf2cc670efd2667d5954eac24a9608af7d9ae789d80a88dd4323"
+  },
+  "started_utc": "2026-12-31T16:49:09+00:00"
+}

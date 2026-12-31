@@ -8,5 +8,9 @@ SHA-256 and kept outside Git. Its distribution and the service are governed by
 their respective terms. No private engine, customer conversation, credential,
 or Élya session checkpoint is bundled.
 
-The offline demonstration uses invented fixtures and a test double. It does
+The demo.py offline demonstration uses invented fixtures and a test double. It does
 not reproduce the liquid-memory engines or measure Cloud performance.
+
+The MIT-licensed storage adapters run independently of the Cloud SDK.
+The storage checks use real database engines with synthetic inputs. Drivers
+and database servers are installed separately under their own licenses.

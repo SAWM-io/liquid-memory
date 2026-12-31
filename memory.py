@@ -1,4 +1,4 @@
-"""Small public-SDK adapter; the checkpoint is a receipt index, not a memory engine.
+"""Write recovery for persistent stores and the public SDK. The checkpoint indexes receipts.
 
 One application writer per checkpoint. Keep its directory private: it contains exact
 source text. Back it up deliberately; it cannot automatically restore Cloud data.
@@ -48,10 +48,10 @@ class WorldMemory:
         except FileExistsError:
             raise RuntimeError(f"Checkpoint locked: {lock}; inspect the owner before manual recovery")
         try:
-            with os.fdopen(fd, "w") as stream:
+            with os.fdopen(fd, "w", encoding="utf-8") as stream:
                 stream.write(str(os.getpid()))
             if self.path.exists():
-                self.data = json.loads(self.path.read_text())
+                self.data = json.loads(self.path.read_text(encoding="utf-8"))
                 if (self.data.get("schema") != "world-memory-checkpoint/v1"
                         or self.data.get("space_id") != self.space_id):
                     raise ValueError("Checkpoint schema or memory space mismatch")
@@ -65,7 +65,7 @@ class WorldMemory:
     def _save(self):
         fd, name = tempfile.mkstemp(prefix=self.path.name + ".", dir=self.path.parent)
         try:
-            with os.fdopen(fd, "w") as stream:
+            with os.fdopen(fd, "w", encoding="utf-8") as stream:
                 json.dump(self.data, stream, ensure_ascii=False, indent=2)
                 stream.flush()
                 os.fsync(stream.fileno())
@@ -228,6 +228,9 @@ class WorldMemory:
 
     def recall(self, world, query, at_ms=None):
         """Return at most 10 verified TSST evidence entries, never an exhaustive history."""
+        method = "recall_tsst" if at_ms is None else "flashback_tsst"
+        if not callable(getattr(self.client, method, None)):
+            raise NotImplementedError("This store does not implement TSST retrieval")
         with self._locked():
             entity = self._world(world)
         if at_ms is None:
@@ -254,6 +257,8 @@ class WorldMemory:
 
     def observe(self, world):
         """Read ODVL for locally known candidates; unavailable is never measured zero."""
+        if not callable(getattr(self.client, "odvl_observe", None)):
+            raise NotImplementedError("This store does not implement ODVL")
         snapshot = self.resume(world)
         ids = list(dict.fromkeys(op["body"]["candidate_id"] for op in snapshot["known_facts"].values()))
         if not ids:
@@ -291,6 +296,9 @@ class WorldMemory:
         Backups, external model logs and other application copies require their
         own lifecycle handling. The Cloud entity is not reusable after purge.
         """
+        # An unsupported purge must never leave the checkpoint in purge_pending.
+        if not callable(getattr(self.client, "purge_entity", None)):
+            raise NotImplementedError("This store does not support verified Cloud erasure")
         _text(operation_id, "operation_id", 160)
         with self._locked():
             item = self.data["worlds"].get(world)

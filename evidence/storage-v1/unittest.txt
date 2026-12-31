@@ -1,0 +1,40 @@
+test_mismatch_never_replaces_existing_sdk (test_bootstrap.BootstrapTests.test_mismatch_never_replaces_existing_sdk) ... ok
+test_verified_bytes_are_written_exactly (test_bootstrap.BootstrapTests.test_verified_bytes_are_written_exactly) ... ok
+test_explicit_entity_confirmation_required (test_governance.GovernanceTests.test_explicit_entity_confirmation_required) ... ok
+test_lost_ack_retries_exact_purge_after_restart (test_governance.GovernanceTests.test_lost_ack_retries_exact_purge_after_restart) ... ok
+test_partial_purge_never_counts_as_complete (test_governance.GovernanceTests.test_partial_purge_never_counts_as_complete) ... ok
+test_purge_removes_local_fact_copies_preserves_other_world_and_blocks_reuse (test_governance.GovernanceTests.test_purge_removes_local_fact_copies_preserves_other_world_and_blocks_reuse) ... ok
+test_receipt_without_explicit_scope_is_not_enough (test_governance.GovernanceTests.test_receipt_without_explicit_scope_is_not_enough) ... ok
+test_trace_is_scoped_and_explicitly_local (test_governance.GovernanceTests.test_trace_is_scoped_and_explicitly_local) ... ok
+test_wrong_scope_receipt_blocks_local_reuse (test_governance.GovernanceTests.test_wrong_scope_receipt_blocks_local_reuse) ... ok
+test_exclusive_lock_and_space_mismatch (test_memory.MemoryTests.test_exclusive_lock_and_space_mismatch) ... ok
+test_flashback_must_be_explicit_and_never_falls_back (test_memory.MemoryTests.test_flashback_must_be_explicit_and_never_falls_back) ... ok
+test_old_confirmed_memories_remain_available (test_memory.MemoryTests.test_old_confirmed_memories_remain_available) ... ok
+test_old_uncertain_creation_does_not_create_a_second_world (test_memory.MemoryTests.test_old_uncertain_creation_does_not_create_a_second_world) ... ok
+test_old_uncertain_write_requires_reconciliation_not_replay (test_memory.MemoryTests.test_old_uncertain_write_requires_reconciliation_not_replay) ... ok
+test_receipt_required_before_confirmation (test_memory.MemoryTests.test_receipt_required_before_confirmation) ... ok
+test_revision_history_provenance_and_world_separation (test_memory.MemoryTests.test_revision_history_provenance_and_world_separation) ... ok
+test_size_and_confidence_validation_without_truncation (test_memory.MemoryTests.test_size_and_confidence_validation_without_truncation) ... ok
+test_unavailable_odvl_is_not_zero_and_false_write_flag_is_valid (test_memory.MemoryTests.test_unavailable_odvl_is_not_zero_and_false_write_flag_is_valid) ... ok
+test_uncertain_write_replays_exact_request_after_restart (test_memory.MemoryTests.test_uncertain_write_replays_exact_request_after_restart) ... ok
+test_unverified_or_wrong_scope_evidence_is_rejected (test_memory.MemoryTests.test_unverified_or_wrong_scope_evidence_is_rejected) ... ok
+test_wrong_receipt_scope_remains_pending (test_memory.MemoryTests.test_wrong_receipt_scope_remains_pending) ... ok
+test_revision_scope_tsst_flashback_and_odvl_wire_contract (test_sdk_transport.PublishedSDKTransportTests.test_revision_scope_tsst_flashback_and_odvl_wire_contract) ... ok
+test_create_replay_and_conflict (test_stores.MongoTests.test_create_replay_and_conflict) ... ok
+test_failed_write_rollback_and_old_receipt (test_stores.MongoTests.test_failed_write_rollback_and_old_receipt) ... ok
+test_two_process_recovery_and_simultaneous_retry (test_stores.MongoTests.test_two_process_recovery_and_simultaneous_retry) ... ok
+test_unicode_reopen_and_unsupported_cloud_controls (test_stores.MongoTests.test_unicode_reopen_and_unsupported_cloud_controls) ... ok
+test_create_replay_and_conflict (test_stores.PostgresTests.test_create_replay_and_conflict) ... ok
+test_failed_write_rollback_and_old_receipt (test_stores.PostgresTests.test_failed_write_rollback_and_old_receipt) ... ok
+test_two_process_recovery_and_simultaneous_retry (test_stores.PostgresTests.test_two_process_recovery_and_simultaneous_retry) ... ok
+test_unicode_reopen_and_unsupported_cloud_controls (test_stores.PostgresTests.test_unicode_reopen_and_unsupported_cloud_controls) ... ok
+test_create_replay_and_conflict (test_stores.SQLiteTests.test_create_replay_and_conflict) ... ok
+test_failed_write_rollback_and_old_receipt (test_stores.SQLiteTests.test_failed_write_rollback_and_old_receipt) ... ok
+test_require_explicit_storage (test_stores.SQLiteTests.test_require_explicit_storage) ... ok
+test_two_process_recovery_and_simultaneous_retry (test_stores.SQLiteTests.test_two_process_recovery_and_simultaneous_retry) ... ok
+test_unicode_reopen_and_unsupported_cloud_controls (test_stores.SQLiteTests.test_unicode_reopen_and_unsupported_cloud_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 3.730s
+
+OK

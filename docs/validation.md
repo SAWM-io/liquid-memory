@@ -1,5 +1,13 @@
 # Validation of this reference example
 
+## Persistent stores, 31 December 2026
+
+The [recovery report](storage.md) covers three databases, with raw records,
+verification commands and SHA-256 checksums. The expanded suite passed all
+35 tests with both server databases and the pinned SDK configured.
+
+## Earlier offline and SDK checks
+
 Checked on 24 October 2026 using Python 3.13, including the governance update.
 
 - 22 tests passed, with the pinned public SDK installed.
@@ -27,8 +35,8 @@ python -m unittest discover -s tests -v
 python demo.py
 ```
 
-Without the downloaded SDK, its contract test is explicitly skipped; the other
-21 tests need only the Python standard library.
+The original suite skipped its SDK contract test without the downloaded SDK.
+The other 21 tests used only the Python standard library.
 
 No authenticated live Cloud writes or live LLM character tests were performed
 for this repository release. These tests do not measure retrieval recall,
