@@ -45,7 +45,7 @@ These authors tried related cases in their own software. The links identify the 
 | [s78519300-creator](https://github.com/s78519300-creator) | [Agent Flight Recorder](https://github.com/s78519300-creator/agent-flight-recorder/pull/2) | Fixed five of six misses in SAWM’s simulated refunds. The [release notes](https://github.com/s78519300-creator/agent-flight-recorder/blob/4de6c014a7f97e2193f94da345ccca6208de2b60/CHANGELOG.md#L3-L18) credit the Basira team and document a remaining ambiguity about approval. |
 | [LucaFrancoAtlas](https://github.com/LucaFrancoAtlas) | [CrewAI](https://github.com/crewAIInc/crewAI/pull/11768#issuecomment-8278933728) | Reproduced a duplicate write on a lost acknowledgement and tested a same-flow retry fix. A new run can still duplicate a record. |
 | [ajmeier2](https://github.com/ajmeier2) | [MCAP / Foxglove](https://github.com/foxglove/mcap/discussions/2026#discussioncomment-20852986) | Simulated two cuts in a five-message recording. The same exit status hid different recovery counts, four and five. Checked the source of the last observation. |
-| [recued](https://github.com/recued) | [Recued / FastMCP](https://github.com/PrefectHQ/fastmcp/discussions/7824#discussioncomment-20774532) | Replayed three tool lists on Recued’s MCP server. Replacing the complete list removed a withdrawn tool that merging had kept. |
+| [recued](https://github.com/recued) | [Recued / FastMCP](https://github.com/PrefectHQ/fastmcp/discussions/7824#discussioncomment-20774532) | [Replayed three tool lists offline](reports/2027-01-01-stale-mcp-tool.md) from Recued’s MCP server. Merging kept a withdrawn tool. Replacing the complete list removed it. |
 
 ## Directories listing Basira
 
