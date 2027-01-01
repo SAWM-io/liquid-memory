@@ -6,6 +6,10 @@
 
 [English](README.md) · [Guide développeur](docs/agents-and-characters.md) · [Documentation Basira](https://basira.sawm.io/documentation)
 
+[Tests et crédits](community/README.fr.md) · [Proposer un rapport par pull request](community/REPORT.fr.md)
+
+**Claude → DeepSeek, puis l’inverse.** Une livraison passe du quai B83 au quai T57. Le modèle suivant retrouve-t-il la correction et la consigne d’origine ? [Rejouer les traces de SAWM hors ligne](community/README.fr.md).
+
 ## Reprendre une écriture sans compte Cloud
 
 Vous pouvez utiliser **SQLite, PostgreSQL ou MongoDB** avec le même code
@@ -144,6 +148,28 @@ de tout le Cloud. Les recherches TSST sont limitées à dix résultats par appel
 pas à dix souvenirs stockés. L'absence d'un résultat ne prouve pas l'absence
 d'un souvenir. Le modèle, la détection automatique des sujets et les validations
 métier sont à connecter par votre application.
+
+## Tests et références de la communauté
+
+Merci à celles et ceux qui ont testé un cas, vérifié des résultats ou cité nos travaux. Les liens permettent de lire chaque contribution. Une mention n’implique ni recommandation ni partenariat.
+
+| Travail | Compte et projet |
+|---|---|
+| Basira Cloud | [Malena-yy](https://github.com/Malena-yy) · [OmniMemEval](https://github.com/MemTensor/OmniMemEval/pull/56#issuecomment-8248782067) |
+| Vérifications de réponses et de traces publiées | [danielfullsite](https://github.com/danielfullsite) · [LongMemEval](https://github.com/xiaowu0162/LongMemEval/issues/73#issuecomment-8237338391) <br> [embervy-founder](https://github.com/embervy-founder) · [Embervy](https://github.com/Embervy-ai/embervy-benchmarks/issues/2#issuecomment-8250722142) |
+|   | [PrayasPanda](https://github.com/PrayasPanda) · [Embervy Benchmarks](https://github.com/Embervy-ai/embervy-benchmarks/issues/2) <br> [ramonfaurdaniel-png](https://github.com/ramonfaurdaniel-png) · [Memora Checks / Dify](https://github.com/langgenius/dify/discussions/49430#discussioncomment-20927208) |
+|   | [terracore-kr](https://github.com/terracore-kr) · [AI Memory Date Test](https://github.com/terracore-kr/ai-memory-date-test/issues/4#issuecomment-7249685907) |
+| Essais connexes sur d’autres systèmes | [salahmakboul](https://github.com/salahmakboul) · [Call4Agents](https://github.com/salahmakboul/call4agents/pull/72#issuecomment-8251197648) <br> [DevAtzma](https://github.com/DevAtzma) · [Memtru / DeepEval](https://github.com/confident-ai/deepeval/discussions/4041#discussioncomment-20975601) |
+|   | [TimeLayer-OS](https://github.com/TimeLayer-OS) · [TimeLayer / Microsoft Agent Framework](https://github.com/microsoft/agent-framework/discussions/10755#discussioncomment-20905189) <br> [vgudur-dev](https://github.com/vgudur-dev) · [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard/discussions/247#discussioncomment-20846496) |
+|   | [s78519300-creator](https://github.com/s78519300-creator) · [Agent Flight Recorder](https://github.com/s78519300-creator/agent-flight-recorder/pull/2) <br> [LucaFrancoAtlas](https://github.com/LucaFrancoAtlas) · [CrewAI](https://github.com/crewAIInc/crewAI/pull/11768#issuecomment-8278933728) |
+|   | [ajmeier2](https://github.com/ajmeier2) · [MCAP / Foxglove](https://github.com/foxglove/mcap/discussions/2026#discussioncomment-20852986) <br> [recued](https://github.com/recued) · [Recued / FastMCP](https://github.com/PrefectHQ/fastmcp/discussions/7824#discussioncomment-20774532) |
+| Annuaires qui référencent Basira | [dell-zhang](https://github.com/dell-zhang) · [TeleAI-UAGI/Awesome-Agent-Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory/blob/d66cc55cbf53ba617a1888060401c7f2d744812c/README.md#L1544-L1547) <br> [code4DB](https://github.com/code4DB) · [OpenDataBox/awesome-agent-memory](https://github.com/OpenDataBox/awesome-agent-memory/blob/27f813a331338c47ffad31153e92e10f2ed94203/README.md#L2626-L2627) |
+|   | [haoruilee](https://github.com/haoruilee) · [haoruilee/awesome-agent-native-services](https://github.com/haoruilee/awesome-agent-native-services/blob/31511444c5602c3d6d4b427ed9951a0d681fabfe/README.md#L494) <br> [OlyaTi](https://github.com/OlyaTi) · [mnemoverse/awesome-agent-memory](https://github.com/mnemoverse/awesome-agent-memory/blob/5149a30675f7349d7ad6b39fb4b66814f340d2e5/README.md#L44) |
+| Retours sur un produit et crédits de jeux | [JinJis](https://github.com/JinJis) · [Tiara](https://github.com/OpenAgenticFlow/tiara/issues/75) <br> [kitao](https://github.com/kitao) · [Pyxel](https://github.com/kitao/pyxel/discussions/766#discussioncomment-20748911) |
+|   | [evorjh](https://github.com/evorjh) · [Amusehall](https://github.com/evorjh/awesome-games-made-with-ai/issues/31#issuecomment-8074074723) |
+| Citation de résultats | [agent-memory-lab](https://github.com/agent-memory-lab) · [Agent Memory Lab](https://github.com/agent-memory-lab/agent-memory/pull/76#issuecomment-8057743083) |
+
+[Méthodes et preuves originales](community/README.fr.md) · [Proposer un rapport par pull request](community/REPORT.fr.md)
 
 [Licence MIT](LICENSE) pour cet exemple et ses visuels. Les moteurs Cloud ne sont
 pas publiés dans ce dépôt. [Périmètre](NOTICE.md).
