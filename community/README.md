@@ -26,10 +26,10 @@ These checks used existing files. They did not involve a new Cloud run.
 
 | Account | Project and source | What happened |
 |---|---|---|
-| [danielfullsite](https://github.com/danielfullsite) | [LongMemEval](https://github.com/xiaowu0162/LongMemEval/issues/73#issuecomment-8237338391) | Matched the 500 saved answers across two judging passes. One GPT-4o verdict changed. |
-| [embervy-founder](https://github.com/embervy-founder) | [Embervy](https://github.com/Embervy-ai/embervy-benchmarks/issues/2#issuecomment-8250722142) | Recomputed agreement between judges and [published the comparison](https://github.com/Embervy-ai/embervy-benchmarks/blob/0227144d0c81648980a3439fdb8a797f0f301958/README.md#L96-L104) on saved answers, including Basira’s. |
+| [danielfullsite](https://github.com/danielfullsite) | [LongMemEval](https://github.com/xiaowu0162/LongMemEval/issues/73#issuecomment-8237338391) | Matched the 500 saved answers across two judging passes. One GPT-4o verdict changed. [Recount](reports/2027-01-01-longmemeval-repeat-verdict.md). |
+| [embervy-founder](https://github.com/embervy-founder) | [Embervy](https://github.com/Embervy-ai/embervy-benchmarks/issues/2#issuecomment-8250722142) | Recomputed agreement between judges and [published the comparison](https://github.com/Embervy-ai/embervy-benchmarks/blob/0227144d0c81648980a3439fdb8a797f0f301958/README.md#L96-L104) on saved answers, including Basira’s. [Three-judge recount](reports/2027-01-01-longmemeval-three-judge-recount.md). |
 | [PrayasPanda](https://github.com/PrayasPanda) | [Embervy Benchmarks](https://github.com/Embervy-ai/embervy-benchmarks/issues/2) | Compared three judges on 500 published Basira answers and reported four split verdicts. |
-| [ramonfaurdaniel-png](https://github.com/ramonfaurdaniel-png) | [Memora Checks / Dify](https://github.com/langgenius/dify/discussions/49430#discussioncomment-20927208) | Replayed two saved files with Memora Checks. Injecting an old result in third place triggered a block at k=3. |
+| [ramonfaurdaniel-png](https://github.com/ramonfaurdaniel-png) | [Memora Checks / Dify](https://github.com/langgenius/dify/discussions/49430#discussioncomment-20927208) | Replayed two saved files with Memora Checks. Injecting an old result in third place triggered a block at k=3. [Reproduction](reports/2027-01-01-memora-revision-cutoff.md). |
 | [terracore-kr](https://github.com/terracore-kr) | [AI Memory Date Test](https://github.com/terracore-kr/ai-memory-date-test/issues/4#issuecomment-7249685907) | Re-scored SAWM’s saved answers and reported 339/360 in the [project table](https://github.com/terracore-kr/ai-memory-date-test/blob/2ec4527e94f5308e5f915fecfffd34d161eeab91/README.md#L24-L31). |
 
 ## Related tests on other systems
