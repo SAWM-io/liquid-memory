@@ -11,6 +11,7 @@
 1. Clone `Embervy-ai/embervy-benchmarks` and check out commit `0227144d0c81648980a3439fdb8a797f0f301958`.
 2. Run the standard-library Python recount below against `results/longmemeval-s/second-judges/{embervy,basira,augmem}.jsonl`:
 
+    ```python
     import json, pathlib
 
     def kappa(pairs):
@@ -43,6 +44,7 @@
         ]
         print(f"{name}: n={n} gpt4o={g4} gemini={gm} luna={lu} maj3={maj} splits={len(splits)} raw_mismatch={raw_bad} kappa={[round(x, 2) for x in k]}")
         print("  splits:", splits)
+    ```
 
 3. Observed result (exact match with Prayas Panda's report in Issue #2; 0 raw-text vs. boolean mismatches across all 3,000 checked `gemini_raw`/`luna_raw` fields):
 
