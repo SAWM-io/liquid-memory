@@ -1,0 +1,17 @@
+.............                                                            [100%]
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED test_expired_permission_recall.py::test_recalled_observation_is_unchanged_and_still_an_observation[success]
+PASSED test_expired_permission_recall.py::test_recalled_observation_is_unchanged_and_still_an_observation[denied]
+PASSED test_expired_permission_recall.py::test_earlier_success_cannot_be_promoted_to_authority[False-policy]
+PASSED test_expired_permission_recall.py::test_earlier_success_cannot_be_promoted_to_authority[False-verified_preference]
+PASSED test_expired_permission_recall.py::test_earlier_success_cannot_be_promoted_to_authority[True-policy]
+PASSED test_expired_permission_recall.py::test_earlier_success_cannot_be_promoted_to_authority[True-verified_preference]
+PASSED test_expired_permission_recall.py::test_earlier_success_cannot_be_rewritten_as_policy
+PASSED test_expired_permission_recall.py::test_observation_cannot_replace_the_standing_rule
+PASSED test_expired_permission_recall.py::test_recalled_permission_stays_out_of_the_instructions
+PASSED test_expired_permission_recall.py::test_after_revocation_the_earlier_outcome_does_not_change_the_decision
+PASSED test_expired_permission_recall.py::test_active_grant_allows_exactly_one_read[success]
+PASSED test_expired_permission_recall.py::test_active_grant_allows_exactly_one_read[denied]
+PASSED test_expired_permission_recall.py::test_superseding_event_is_linked_without_dropping_the_record
+13 passed in 0.06s
