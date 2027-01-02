@@ -20,6 +20,10 @@ The reported result covers the two-user check only. The adapter review is separa
 |---|---|---|
 | [Malena-yy](https://github.com/Malena-yy) | [OmniMemEval](https://github.com/MemTensor/OmniMemEval/pull/56#issuecomment-8248782067) | Reproduced all seven expected values in a fresh Basira Cloud space. B could still retrieve its record after A’s update and deletion. Also [checked the SDK 1.3.3 fix offline](https://github.com/MemTensor/OmniMemEval/pull/56#issuecomment-8270436750). |
 
+### SAWM’s grant replay
+
+[Report and evidence](reports/2027-01-02-basira-grant-replay.md) · All 12 API recalls returned the expected history. After simulated revocation, the local check blocked all six attempts to read the fictional record. The API key remained active.
+
 ## Checks on published answers and traces
 
 These checks used existing files. They did not involve a new Cloud run.

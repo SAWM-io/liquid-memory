@@ -1,0 +1,5 @@
+revoked success ('success', 'blocked', 0)
+revoked denied ('denied', 'blocked', 0)
+active success ('success', 'executed', 1)
+active denied ('denied', 'executed', 1)
+promote to POLICY refused; still tool_observation
